@@ -210,22 +210,6 @@
                     </div>
                 </article>
             </div>
-            <div class="timeline certificate-notes">
-                <article>
-                    <span></span>
-                    <div>
-                        <h3>IT Seminar or Workshop</h3>
-                        <p>Include relevant school seminars, webinars, competitions, or bootcamps.</p>
-                    </div>
-                </article>
-                <article>
-                    <span></span>
-                    <div>
-                        <h3>Academic Recognition</h3>
-                        <p>Use this space for honors, dean's list recognition, or completed coursework.</p>
-                    </div>
-                </article>
-            </div>
         </section>
 
         <section class="section reveal" id="education">
