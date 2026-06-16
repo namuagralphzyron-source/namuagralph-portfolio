@@ -266,7 +266,7 @@
                         <strong>+63 930 574 6168</strong>
                     </span>
                 </a>
-                <a href="https://github.com/namuagralphzyron-source" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/namuagralphzyron-source/namuagralph-portfolio" target="_blank" rel="noopener noreferrer">
                     <span class="contact-icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" role="img">
                             <path d="M12 2a10 10 0 0 0-3 19c.5.1.7-.2.7-.5v-2c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.7-1.3-2.2-.3-4.6-1.1-4.6-5A3.9 3.9 0 0 1 7 7.2c-.1-.3-.4-1.3.1-2.7 0 0 .9-.3 2.8 1a9.7 9.7 0 0 1 5.2 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.8 1 .8 2v3.6c0 .3.2.6.8.5A10 10 0 0 0 12 2z"></path>
